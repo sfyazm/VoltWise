@@ -1,0 +1,92 @@
+<resources>
+    <!-- ======== App name (shown in the title bar) ======== -->
+    <string name="app_name">VoltWise</string>
+    <string name="title_history">Saved Bills</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About VoltWise</string>
+
+    <!-- ======== Month list for the dropdown ======== -->
+    <string-array name="months">
+        <item>-- Select month --</item>
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- ======== Main page ======== -->
+    <string name="header_title">Estimate your monthly electricity bill</string>
+    <string name="header_subtitle">Fill in the 3 steps below, then tap CALCULATE.</string>
+    <string name="label_month">1. Choose the month</string>
+    <string name="label_units">2. Enter electricity used</string>
+    <string name="hint_units">Units used (kWh)</string>
+    <string name="helper_units">Whole number from 1 to 1000. Find it on your bill or meter.</string>
+    <string name="label_rebate">3. Choose your rebate</string>
+    <string name="helper_rebate" formatted="false">Slide to pick a rebate from 0% to 5%.</string>
+    <string name="rebate_zero" formatted="false">0%</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_save">Save to history</string>
+    <string name="result_title">Your estimate</string>
+    <string name="label_total">Total charges</string>
+    <string name="label_final">Final cost after rebate</string>
+    <string name="label_breakdown">How it was calculated</string>
+    <string name="notice_title">Tariff rates (sen per kWh)</string>
+    <string name="notice_body">• 1 to 200 kWh: 21.8 sen\n• 201 to 300 kWh: 33.4 sen\n• 301 to 600 kWh: 51.6 sen\n• 601 to 1000 kWh: 54.6 sen\n\nTip: tap the clock icon on the top bar to see your saved bills, or the (i) icon for help.</string>
+    <string name="menu_history">History</string>
+    <string name="menu_about">About</string>
+
+    <!-- ======== Messages (errors / notices) ======== -->
+    <string name="error_month">Please choose a month first.</string>
+    <string name="msg_saved">Bill for %1$s saved!</string>
+    <string name="msg_save_failed">Sorry, the record could not be saved. Please try again.</string>
+    <string name="msg_cleared">Form cleared.</string>
+    <string name="msg_updated">Record updated.</string>
+    <string name="msg_deleted">Record deleted.</string>
+    <string name="msg_not_found">Record not found.</string>
+    <string name="action_view">VIEW</string>
+
+    <!-- ======== History page ======== -->
+    <string name="history_hint">Tap a month to view, edit or delete it.</string>
+    <string name="history_empty">No saved bills yet.\n\nGo back, calculate a bill and tap SAVE TO HISTORY.</string>
+    <string name="history_count">%1$d record(s) saved</string>
+    <string name="item_icon_desc">Bill icon</string>
+
+    <!-- ======== Detail page ======== -->
+    <string name="detail_title">Bill information</string>
+    <string name="label_month_plain">Month</string>
+    <string name="label_units_plain">Units used</string>
+    <string name="label_rebate_plain">Rebate</string>
+    <string name="units_value">%1$d kWh</string>
+    <string name="edit_title">Edit this record</string>
+    <string name="edit_hint">Change any field, then tap UPDATE. The cost is recalculated for you.</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_delete">Delete</string>
+    <string name="delete_title">Delete record?</string>
+    <string name="delete_message">This will permanently delete the bill for %1$s.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- ======== About page (EDIT THESE WITH YOUR DETAILS) ======== -->
+    <string name="about_photo_desc">Student photo</string>
+    <string name="about_name">AININ SOFIYA BINTI AZMAN</string>
+    <string name="about_student_id">Student ID: 2024803304</string>
+    <string name="about_class">Group: CDCS2515A</string>
+    <string name="about_course">ICT602 Mobile Technology and Development</string>
+    <string name="about_programme">Bachelor of Computer Science (Hons.) Netcentric Computing, Faculty of Computer and Mathematical Sciences, UiTM Shah Alam</string>
+    <string name="about_app_title">About this app</string>
+    <string name="about_app_desc">VoltWise estimates your monthly electricity bill using block tariff rates, applies your rebate, and keeps a history of your bills in an offline database on your phone.</string>
+    <string name="about_website_label">App website (GitHub):</string>
+    <string name="about_website_url">https://github.com/YOUR_USERNAME/VoltWise</string>
+    <string name="about_howto_title">How to use VoltWise</string>
+    <string name="about_howto_body">1. On the home page, choose the month from the dropdown.\n\n2. Type the electricity units used, between 1 and 1000 kWh.\n\n3. Move the slider to choose your rebate (0% to 5%).\n\n4. Tap CALCULATE. Total charges and the final cost after rebate appear on the same page, with a block by block breakdown.\n\n5. Tap SAVE TO HISTORY to store the result in the phone\'s database.\n\n6. Tap the clock icon on the top bar to open Saved Bills. Each row shows the month and final cost.\n\n7. Tap a month to see full details. Change the values and tap UPDATE, or tap DELETE to remove the record.\n\n8. Tap CLEAR on the home page to start again.</string>
+    <string name="about_copyright">© 2026 Ainin. All rights reserved.\nFor educational use in ICT602, UiTM.</string>
+</resources>

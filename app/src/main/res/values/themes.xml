@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Our custom theme.
+        "Light.DarkActionBar" = light screens + a coloured title bar (action bar)
+        that shows the app name. We do NOT use DayNight, so the app always
+        stays in light mode (the brief says no dark mode in the video).
+    -->
+    <style name="Theme.VoltWise" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Title bar and main buttons -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Slider, highlights, Snackbar action -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Phone status bar (top strip with the clock) -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+        <!-- Stops the phone from forcing dark mode on our app -->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+</resources>

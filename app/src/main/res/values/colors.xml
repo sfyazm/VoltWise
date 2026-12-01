@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom colour palette: deep indigo + electric amber -->
+    <color name="primary">#283593</color>
+    <color name="primary_dark">#1A237E</color>
+    <color name="accent">#FFB300</color>
+    <color name="accent_dark">#FF8F00</color>
+
+    <color name="screen_background">#F3F5FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="notice_background">#FFF8E1</color>
+    <color name="notice_border">#FFD54F</color>
+
+    <color name="text_main">#212121</color>
+    <color name="text_hint">#6B7280</color>
+    <color name="money_green">#2E7D32</color>
+    <color name="danger_red">#C62828</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
