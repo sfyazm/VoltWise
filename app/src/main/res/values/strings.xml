@@ -85,7 +85,7 @@
     <string name="about_app_title">About this app</string>
     <string name="about_app_desc">VoltWise estimates your monthly electricity bill using block tariff rates, applies your rebate, and keeps a history of your bills in an offline database on your phone.</string>
     <string name="about_website_label">App website (GitHub):</string>
-    <string name="about_website_url">https://github.com/YOUR_USERNAME/VoltWise</string>
+    <string name="about_website_url">https://github.com/sfyazm/VoltWise</string>
     <string name="about_howto_title">How to use VoltWise</string>
     <string name="about_howto_body">1. On the home page, choose the month from the dropdown.\n\n2. Type the electricity units used, between 1 and 1000 kWh.\n\n3. Move the slider to choose your rebate (0% to 5%).\n\n4. Tap CALCULATE. Total charges and the final cost after rebate appear on the same page, with a block by block breakdown.\n\n5. Tap SAVE TO HISTORY to store the result in the phone\'s database.\n\n6. Tap the clock icon on the top bar to open Saved Bills. Each row shows the month and final cost.\n\n7. Tap a month to see full details. Change the values and tap UPDATE, or tap DELETE to remove the record.\n\n8. Tap CLEAR on the home page to start again.</string>
     <string name="about_copyright">© 2026 Ainin. All rights reserved.\nFor educational use in ICT602, UiTM.</string>
