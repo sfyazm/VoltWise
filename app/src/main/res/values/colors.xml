@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Custom colour palette: deep indigo + electric amber -->
     <color name="primary">#283593</color>
     <color name="primary_dark">#1A237E</color>
     <color name="accent">#FFB300</color>

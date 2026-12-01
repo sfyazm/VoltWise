@@ -1,11 +1,10 @@
 <resources>
-    <!-- ======== App name (shown in the title bar) ======== -->
+
     <string name="app_name">VoltWise</string>
     <string name="title_history">Saved Bills</string>
     <string name="title_detail">Bill Details</string>
     <string name="title_about">About VoltWise</string>
 
-    <!-- ======== Month list for the dropdown ======== -->
     <string-array name="months">
         <item>-- Select month --</item>
         <item>January</item>
@@ -44,7 +43,7 @@
     <string name="menu_history">History</string>
     <string name="menu_about">About</string>
 
-    <!-- ======== Messages (errors / notices) ======== -->
+    <!-- ======== Messages ======== -->
     <string name="error_month">Please choose a month first.</string>
     <string name="msg_saved">Bill for %1$s saved!</string>
     <string name="msg_save_failed">Sorry, the record could not be saved. Please try again.</string>
@@ -75,7 +74,7 @@
     <string name="action_delete">Delete</string>
     <string name="action_cancel">Cancel</string>
 
-    <!-- ======== About page (EDIT THESE WITH YOUR DETAILS) ======== -->
+    <!-- ======== About page ======== -->
     <string name="about_photo_desc">Student photo</string>
     <string name="about_name">AININ SOFIYA BINTI AZMAN</string>
     <string name="about_student_id">Student ID: 2024803304</string>
